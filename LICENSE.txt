@@ -1,0 +1,31 @@
+VaultKey Kullanıcı Lisansı 1.0
+© 2026 NightFox Studio. Tüm hakları saklıdır.
+
+1. Hak sahibi
+VaultKey yazılımı, arayüzü, ikonu ve bu sitenin özgün içeriği NightFox Studio’ya aittir. Bu lisans mülkiyet devretmez.
+
+2. Verilen haklar
+VaultKey’i kendi cihazlarında ve kullanma yetkin olan USB belleklerde kullanabilirsin. Bu hak münhasır değildir ve devredilemez. Kurum içi kullanım da bu koşullara tabidir.
+
+3. Yasaklar
+NightFox Studio’nun yazılı izni olmadan yazılımı satamaz, kiralayamaz, yeniden dağıtamaz, değiştirilmiş sürümünü yayınlayamaz veya VaultKey adını ve ikonunu kullanamazsın. Tersine mühendislik yalnızca kanunun izin verdiği ölçüde yapılabilir.
+
+4. Hukuka uygun kullanım
+Yazılımı sana ait olmayan veya yetkin bulunmayan verileri şifrelemek ya da erişime kapatmak için kullanamazsın.
+
+5. Parola ve yedek
+Parola ve kurtarma kodunun saklanması kullanıcıya aittir. İkisi de kaybolursa dosyalar kurtarılamayabilir. Şifrelemeden önce yedek al.
+
+6. Simülasyon
+Sitedeki demo gerçek şifreleme yapmaz ve gerçek dosyaları korumaz.
+
+7. Sorumluluk
+Yazılım, yürürlükteki hukukun izin verdiği ölçüde “olduğu gibi” sunulur. Kasıt ve ağır kusurdan doğan sorumluluk ile tüketicilerin kanuni hakları saklıdır.
+
+8. Sona erme ve hukuk
+Koşullar ihlal edilirse kullanım hakkı sona erer. Bu lisansa Türkiye Cumhuriyeti hukuku uygulanır.
+
+Üçüncü taraf bileşenler
+- Bootstrap 5.3.3: MIT Lisansı · © The Bootstrap Authors (https://github.com/twbs/bootstrap/blob/v5.3.3/LICENSE)
+- Popper (Bootstrap paketi içinde): MIT Lisansı (https://github.com/floating-ui/floating-ui/blob/v2.x/LICENSE.md)
+- Inter yazı tipi: SIL Open Font License 1.1 · © The Inter Project Authors (https://github.com/rsms/inter/blob/master/LICENSE.txt)
