@@ -1,14 +1,14 @@
-![VaultKey Icon](assets/icon.png)
+![DiskKey Icon](assets/icon.png)
 
-# VaultKey – Official Website
+# DiskKey – Official Website
 
-**VaultKey**, USB bellek güvenliği için geliştirilen uygulamanın resmi tanıtım ve bilgilendirme web sitesidir.
+**DiskKey**, USB bellek güvenliği için geliştirilen uygulamanın resmi tanıtım ve bilgilendirme web sitesidir.
 
 Site üzerinden VaultKey hakkında bilgi edinebilir, uygulamanın arayüz simülasyonunu deneyebilir, indirme sayfasına ulaşabilir ve lisans koşullarını inceleyebilirsin.
 
 ## 🌐 Website Features
 
-- **Tanıtım Sayfası:** VaultKey'in amacı ve özellikleri hakkında bilgiler.
+- **Tanıtım Sayfası:** DiskKey'in amacı ve özellikleri hakkında bilgiler.
 - **İndirme Sayfası:** Uygulamanın GitHub Releases sayfasına yönlendirme.
 - **Simülasyon:** USB kilitleme ve kilit açma arayüzünü deneyimleme.
 - **Lisans Sayfası:** Kullanıcı lisansı ve üçüncü taraf bileşenlerin lisansları.
@@ -26,13 +26,13 @@ Site üzerinden VaultKey hakkında bilgi edinebilir, uygulamanın arayüz simül
 ## 📁 Project Structure
 
 ```text
-VaultKey-Site/
+DiskKey-Site/
 │
+├── 404.html
 ├── index.html
 ├── indir.html
-├── simulasyon.html
 ├── lisans.html
-├── 404.html
+├── simulasyon.html
 │
 ├── assets/
 │   ├── icon.png
@@ -50,13 +50,13 @@ Web sitesindeki simülasyon yalnızca arayüzü tanıtmak amacıyla hazırlanmı
 
 © 2026 NightFox Studio. All rights reserved.
 
-Website content, design, icon and original assets are subject to the **VaultKey Kullanıcı Lisansı 1.0**.
+Website content, design, icon and original assets are subject to the **DiskKey Kullanıcı Lisansı 1.0**.
 
 For detailed terms, see [LICENSE.txt](LICENSE.txt).
 
 ---
 
-**VaultKey — Your Key to Security, Your Control.**
+**DiskKey — Your Key to Security, Your Control.**
 
 🇹🇷 Güvenliğin Anahtarı, Kontrol Sende.  
 🇬🇧 Your Key to Security, Your Control.  
