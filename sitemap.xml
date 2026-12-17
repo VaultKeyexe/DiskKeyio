@@ -1,21 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://vaultkeyexe.github.io/Web-VaultKey/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://vaultkeyexe.github.io/Web-VaultKey/indir.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://vaultkeyexe.github.io/Web-VaultKey/lisans.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
+  <url><loc>https://vaultkeyexe.github.io/DiskKeyio/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://vaultkeyexe.github.io/DiskKeyio/indir.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vaultkeyexe.github.io/DiskKeyio/screenshots.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vaultkeyexe.github.io/DiskKeyio/simulasyon.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vaultkeyexe.github.io/DiskKeyio/security.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vaultkeyexe.github.io/DiskKeyio/surum-gecmisi.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vaultkeyexe.github.io/DiskKeyio/yardim.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vaultkeyexe.github.io/DiskKeyio/lisans.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>
