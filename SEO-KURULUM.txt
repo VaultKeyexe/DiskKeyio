@@ -1,4 +1,4 @@
-VAULTKEY SEO UPDATE — DEPLOYMENT NOTES
+DISKKEY SEO UPDATE — DEPLOYMENT NOTES
 
 This archive preserves the existing dark blue visual theme and multilingual interface.
 
@@ -32,3 +32,10 @@ After publishing:
 Important:
 - This archive does not change the Windows application executable.
 - The homepage text describes only claims already present in the supplied site. Verify all product/security claims against the actual release before publishing.
+
+
+Brand transition note:
+- The website's visible brand, page titles, metadata, translations, license text, and AI-readable product summary have been changed to DiskKey.
+- The existing GitHub Pages address, project path, and GitHub repository URLs were kept unchanged so the current website and download links continue to work.
+- This update does NOT rename or modify the Windows application itself. The currently linked release may still use the VaultKey.exe filename and VaultKey branding inside the app. Rebrand the Windows application and release package separately before claiming the entire product has been renamed.
+- The simulation page now clearly states in Turkish, English, Russian, and Arabic that it is only a demonstration and does not access real USB drives or files or perform real encryption.

@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
-<meta name="description" content="VaultKey web arayüzünü örnek bir USB sürücüsü üzerinde deneyin. Bu demo gerçek dosyaları şifrelemez.">
+<meta name="description" content="DiskKey web arayüzünü örnek bir USB sürücüsü üzerinde deneyin. Bu demo gerçek dosyaları şifrelemez.">
 <meta name="author" content="NightFox Studio">
 <meta name="theme-color" content="#060a1a">
 <link rel="canonical" href="https://vaultkeyexe.github.io/Web-VaultKey/simulasyon.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="VaultKey">
-<meta property="og:title" content="VaultKey arayüz simülasyonu">
-<meta property="og:description" content="VaultKey web arayüzünü örnek bir USB sürücüsü üzerinde deneyin. Bu demo gerçek dosyaları şifrelemez.">
+<meta property="og:site_name" content="DiskKey">
+<meta property="og:title" content="DiskKey arayüz simülasyonu">
+<meta property="og:description" content="DiskKey web arayüzünü örnek bir USB sürücüsü üzerinde deneyin. Bu demo gerçek dosyaları şifrelemez.">
 <meta property="og:url" content="https://vaultkeyexe.github.io/Web-VaultKey/simulasyon.html">
 <meta property="og:image" content="https://vaultkeyexe.github.io/Web-VaultKey/assets/icon.png">
-<title>VaultKey – USB Güvenlik Demosu</title>
+<title>DiskKey – USB Güvenlik Demosu</title>
 <link rel="icon" href="assets/icon.png">
 <link id="bs-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -40,7 +40,8 @@ footer{position:fixed;bottom:0;left:0;right:0;border-radius:0!important}
   <div class="glass p-4 text-center" style="max-width:420px">
     <img src="assets/icon.png" width="96" class="rounded-4 mb-3" alt="">
     <h2 class="h4" data-i18n="sim.overlay_h"></h2>
-    <p class="small"><span data-i18n="sim.overlay_p"></span> <code>vaultkey123</code></p>
+    <p class="small"><span data-i18n="sim.overlay_p"></span> <code>diskkey123</code></p>
+    <p class="small text-warning mb-0" data-i18n="sim.disclaimer"></p>
     <button class="btn btn-primary btn-lg w-100 mb-2" onclick="document.getElementById('start').remove();last=Date.now()" data-i18n="sim.overlay_btn"></button>
     <a href="index.html" class="small d-block mb-3" data-i18n="sim.overlay_back"></a>
     <div class="dropdown d-inline-block">
@@ -55,6 +56,10 @@ footer{position:fixed;bottom:0;left:0;right:0;border-radius:0!important}
   </div>
 </div>
 <div class="container-fluid py-3">
+  <div class="alert alert-warning py-2 mb-3 small" role="note">
+    <strong data-i18n="sim.disclaimer_title">Demo bilgilendirmesi:</strong>
+    <span data-i18n="sim.disclaimer">Bu sayfa, DiskKey arayüzünü gösteren bir demo simülasyonudur; gerçek USB belleklere veya dosyalarınıza erişmez ve gerçek şifreleme yapmaz.</span>
+  </div>
   <div class="d-flex flex-md-column gap-2 float-md-start me-md-3">
     <button class="ico" onclick="alert(vkT('sim.alert_pc',{n:drives.filter(d=>!d.out).length}))">
       <svg viewBox="0 0 24 24" fill="none" stroke="#93c5fd" stroke-width="1.6"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span data-i18n="sim.my_computer"></span></button>
@@ -85,7 +90,7 @@ footer{position:fixed;bottom:0;left:0;right:0;border-radius:0!important}
       <div class="col-md-5" id="list"></div>
       <div class="col-md-7"><div id="panel" class="glass p-3 h-100"></div></div>
     </div>
-    <p class="small text-secondary mt-3 mb-0">© 2026 NightFox Studio. <a href="lisans.html" data-i18n="common.nav_lisans"></a><br><span data-i18n="sim.footer_note"></span> <code>vaultkey123</code></p>
+    <p class="small text-secondary mt-3 mb-0">© 2026 NightFox Studio. <a href="lisans.html" data-i18n="common.nav_lisans"></a><br><span data-i18n="sim.footer_note"></span> <code>diskkey123</code></p>
   </main>
 </div>
 
@@ -133,7 +138,7 @@ footer{position:fixed;bottom:0;left:0;right:0;border-radius:0!important}
 const $=id=>document.getElementById(id);
 const M=id=>bootstrap.Modal.getOrCreateInstance($(id));
 const drives=[
- {name:'KINGSTON (E:)',usedGB:12.4,totalGB:32,enc:true,locked:true,pass:'vaultkey123',code:'VK-7F2A-91KD-33ZQ',tries:3,until:0},
+ {name:'KINGSTON (E:)',usedGB:12.4,totalGB:32,enc:true,locked:true,pass:'diskkey123',code:'VK-7F2A-91KD-33ZQ',tries:3,until:0},
  {name:'SANDISK (F:)',usedGB:3.1,totalGB:16,enc:false,locked:false,tries:3,until:0}
 ];
 let sel=0,last=Date.now();

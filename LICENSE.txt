@@ -1,14 +1,14 @@
-VaultKey Kullanıcı Lisansı 1.0
+DiskKey Kullanıcı Lisansı 1.0
 © 2026 NightFox Studio. Tüm hakları saklıdır.
 
 1. Hak sahibi
-VaultKey yazılımı, arayüzü, ikonu ve bu sitenin özgün içeriği NightFox Studio’ya aittir. Bu lisans mülkiyet devretmez.
+DiskKey yazılımı, arayüzü, ikonu ve bu sitenin özgün içeriği NightFox Studio’ya aittir. Bu lisans mülkiyet devretmez.
 
 2. Verilen haklar
-VaultKey’i kendi cihazlarında ve kullanma yetkin olan USB belleklerde kullanabilirsin. Bu hak münhasır değildir ve devredilemez. Kurum içi kullanım da bu koşullara tabidir.
+DiskKey’i kendi cihazlarında ve kullanma yetkin olan USB belleklerde kullanabilirsin. Bu hak münhasır değildir ve devredilemez. Kurum içi kullanım da bu koşullara tabidir.
 
 3. Yasaklar
-NightFox Studio’nun yazılı izni olmadan yazılımı satamaz, kiralayamaz, yeniden dağıtamaz, değiştirilmiş sürümünü yayınlayamaz veya VaultKey adını ve ikonunu kullanamazsın. Tersine mühendislik yalnızca kanunun izin verdiği ölçüde yapılabilir.
+NightFox Studio’nun yazılı izni olmadan yazılımı satamaz, kiralayamaz, yeniden dağıtamaz, değiştirilmiş sürümünü yayınlayamaz veya DiskKey adını ve ikonunu kullanamazsın. Tersine mühendislik yalnızca kanunun izin verdiği ölçüde yapılabilir.
 
 4. Hukuka uygun kullanım
 Yazılımı sana ait olmayan veya yetkin bulunmayan verileri şifrelemek ya da erişime kapatmak için kullanamazsın.

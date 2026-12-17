@@ -1,6 +1,6 @@
-# VaultKey
+# DiskKey
 
-> VaultKey is a free Windows application by NightFox Studio designed to protect files on USB drives with password-based offline encryption.
+> DiskKey is a free Windows application by NightFox Studio designed to protect files on USB drives with password-based offline encryption.
 
 ## Official website
 - https://vaultkeyexe.github.io/Web-VaultKey/
@@ -9,12 +9,12 @@
 - https://github.com/VaultKeyexe/VaultKeyApp/releases
 
 ## Product facts
-- Product name: VaultKey
+- Product name: DiskKey
 - Publisher: NightFox Studio
 - Platform: Windows 7 or later (as stated on the product website)
 - Price: Free
 - Primary purpose: Password-protected encryption of files stored on USB drives
-- Internet: The product website states that VaultKey does not connect to the internet and does not collect or send user data.
+- Internet: The product website states that DiskKey does not connect to the internet and does not collect or send user data.
 - Installation: The product website describes the application as not requiring installation; the executable is placed on the USB drive.
 - Features listed by the publisher: password protection, file encryption, recovery code, temporary lockout after incorrect password attempts, and automatic locking.
 - Languages listed on the website: Turkish, English, Russian, Arabic.
@@ -34,3 +34,7 @@
 ## Publisher and repository
 - Publisher: NightFox Studio
 - Application repository/releases: https://github.com/VaultKeyexe/VaultKeyApp
+
+## Rebranding note
+- The website brand is DiskKey. The existing GitHub Pages URL and application release repository remain unchanged for compatibility.
+- The currently linked Windows executable may still be named VaultKey.exe and may retain the previous in-app branding until the Windows application is separately updated.

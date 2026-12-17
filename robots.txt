@@ -1,4 +1,4 @@
-# VaultKey website crawler policy
+# DiskKey website crawler policy
 # Search and user-requested fetch bots are allowed.
 User-agent: *
 Allow: /
