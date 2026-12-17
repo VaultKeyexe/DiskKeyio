@@ -1,0 +1,42 @@
+# VaultKey website crawler policy
+# Search and user-requested fetch bots are allowed.
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Training crawlers are controlled separately from search crawlers.
+# These rules do not block the corresponding search/user-fetch bots.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://vaultkeyexe.github.io/Web-VaultKey/sitemap.xml

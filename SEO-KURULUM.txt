@@ -1,0 +1,34 @@
+VAULTKEY SEO UPDATE — DEPLOYMENT NOTES
+
+This archive preserves the existing dark blue visual theme and multilingual interface.
+
+Publish all files and folders in this archive to the ROOT of the existing GitHub Pages repository:
+https://github.com/VaultKeyexe/Web-VaultKey
+
+Verified public website:
+https://vaultkeyexe.github.io/Web-VaultKey/
+
+Added:
+- robots.txt: allows search/user-fetch crawlers (including OAI-SearchBot, Claude-SearchBot and Claude-User).
+- sitemap.xml: lists the public index, download and license pages.
+- llms.txt: concise, factual product information for AI-assisted discovery.
+- Search/social metadata and SoftwareApplication structured data.
+- Crawlable static explanatory content on the homepage.
+- noindex on the demo page and 404 page.
+- Fixed the 404 page's root-relative base tag so project-site assets resolve under /Web-VaultKey/.
+
+Crawler policy:
+- Search crawlers are allowed.
+- GPTBot, ClaudeBot and Google-Extended are disallowed because they are training-oriented crawlers, not the search crawlers used for discovery. This does NOT block OAI-SearchBot, Claude-SearchBot, Claude-User or Googlebot.
+- Robots.txt is a request policy, not access control. It cannot guarantee indexing or AI recommendations.
+
+After publishing:
+1. Open https://vaultkeyexe.github.io/Web-VaultKey/robots.txt
+2. Open https://vaultkeyexe.github.io/Web-VaultKey/sitemap.xml
+3. Submit sitemap.xml in Google Search Console and Bing Webmaster Tools.
+4. Verify the site property and request indexing for the homepage and download page.
+5. Check the deployed pages on mobile and desktop.
+
+Important:
+- This archive does not change the Windows application executable.
+- The homepage text describes only claims already present in the supplied site. Verify all product/security claims against the actual release before publishing.
