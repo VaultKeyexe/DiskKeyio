@@ -1,0 +1,4 @@
+body{font-family:Inter,system-ui,sans-serif;min-height:100vh;background:radial-gradient(circle at 75% 0,#14296b,#060a1a 50%,#02040c) fixed}
+.glass{background:rgba(20,32,70,.45);backdrop-filter:blur(16px);border:1px solid rgba(147,197,253,.2);border-radius:16px}
+.btn{border-radius:12px}
+.hero-img{width:100%;max-width:440px;-webkit-mask-image:radial-gradient(circle,#000 48%,transparent 70%);mask-image:radial-gradient(circle,#000 48%,transparent 70%)}
