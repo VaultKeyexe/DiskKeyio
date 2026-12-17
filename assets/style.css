@@ -1,4 +1,19 @@
-body{font-family:Inter,system-ui,sans-serif;min-height:100vh;background:radial-gradient(circle at 75% 0,#14296b,#060a1a 50%,#02040c) fixed}
-.glass{background:rgba(20,32,70,.45);backdrop-filter:blur(16px);border:1px solid rgba(147,197,253,.2);border-radius:16px}
-.btn{border-radius:12px}
-.hero-img{width:100%;max-width:440px;-webkit-mask-image:radial-gradient(circle,#000 48%,transparent 70%);mask-image:radial-gradient(circle,#000 48%,transparent 70%)}
+body{font-family:Inter,system-ui,sans-serif;min-height:100vh;background:radial-gradient(circle at 75% 0,#14296b,#060a1a 50%,#02040c) fixed;color:#e8eefc}
+.glass{background:rgba(20,32,70,.48);backdrop-filter:blur(16px);border:1px solid rgba(147,197,253,.2);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.16)}
+.btn{border-radius:12px}.hero-img{width:100%;max-width:440px;-webkit-mask-image:radial-gradient(circle,#000 48%,transparent 70%);mask-image:radial-gradient(circle,#000 48%,transparent 70%)}
+.site-navbar{background:rgba(4,9,26,.44);border:1px solid rgba(147,197,253,.13);border-radius:18px;padding:.7rem 1rem;backdrop-filter:blur(14px)}
+.site-navbar .nav-link{color:rgba(232,238,252,.78);font-size:.91rem;padding:.55rem .62rem;border-radius:9px;white-space:nowrap}
+.site-navbar .nav-link:hover,.site-navbar .nav-link.active{color:#fff;background:rgba(59,130,246,.18)}
+.navbar-toggler{border-color:rgba(147,197,253,.35)}
+.section-kicker{color:#93c5fd;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;font-weight:700}
+.feature-icon{width:42px;height:42px;border-radius:13px;background:rgba(59,130,246,.16);display:grid;place-items:center;color:#bfdbfe;font-size:1.15rem}
+.video-frame{width:100%;height:auto;display:block;background:#02040c;border-radius:13px;border:1px solid rgba(147,197,253,.22)}
+.release-card{border-left:3px solid #3b82f6}
+.release-version{display:inline-flex;align-items:center;gap:.45rem;padding:.3rem .65rem;border-radius:999px;background:rgba(59,130,246,.16);color:#bfdbfe;font-size:.82rem;font-weight:700}
+.faq-item{border-top:1px solid rgba(147,197,253,.16);padding:1rem 0}.faq-item:first-of-type{border-top:0}.faq-item summary{cursor:pointer;font-weight:650;color:#f3f6ff}.faq-item summary::marker{color:#60a5fa}.faq-item p{color:#b8c5df;margin:.7rem 0 0;line-height:1.7}
+.text-secondary{color:#aab8d3!important}.site-footer a{color:#bfdbfe;text-decoration:none}.site-footer a:hover{text-decoration:underline;color:#fff}
+.badge-soft{background:rgba(59,130,246,.14);border:1px solid rgba(96,165,250,.24);color:#bfdbfe}
+.content-list li{margin:.45rem 0;color:#c1cce2}.content-list strong{color:#edf4ff}
+[dir="rtl"] .release-card{border-left:0;border-right:3px solid #3b82f6}
+@media(max-width:1199.98px){.site-navbar .navbar-collapse{padding-top:.8rem}.site-navbar .navbar-nav{align-items:stretch!important}.site-navbar .nav-link{white-space:normal}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
