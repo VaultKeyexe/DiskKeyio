@@ -4,7 +4,7 @@
 
 **DiskKey**, USB bellek güvenliği için geliştirilen uygulamanın resmi tanıtım ve bilgilendirme web sitesidir.
 
-Site üzerinden VaultKey hakkında bilgi edinebilir, uygulamanın arayüz simülasyonunu deneyebilir, indirme sayfasına ulaşabilir ve lisans koşullarını inceleyebilirsin.
+Site üzerinden DiskKey hakkında bilgi edinebilir, uygulamanın arayüz simülasyonunu deneyebilir, indirme sayfasına ulaşabilir ve lisans koşullarını inceleyebilirsin.
 
 ## 🌐 Website Features
 

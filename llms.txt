@@ -20,8 +20,11 @@
 - File size: No set file-size limit for the protection workflow
 - Internet: Folder and file-protection operations work offline. The application connects to GitHub only to check for updates
 - Password recovery: A new password can be created using a recovery code or recovery question
-- Failed attempts: The current temporary lock period is 30 seconds after three incorrect attempts; longer waits after further failures are planned for v1.5.0
-- Updates: v1.4.0 checks GitHub Releases at application startup, once per hour, and when internet connectivity is restored. Updates are not automatically downloaded or installed
+- Failed attempts: The app temporarily locks access after three incorrect password attempts
+- Latest release notes provided: v1.6.0
+- v1.5.0 updates: At startup and once per hour, the SHA-256 hash of the running executable is compared with the executable on GitHub Releases. A mismatch opens a required-update screen. The app monitors the Downloads folder, verifies downloaded executable size and SHA-256, allows manual file selection, and supports optional automatic installation or manual installation through the folder view.
+- v1.6.0 updates: The scrypt password-to-key derivation cost is increased fourfold; existing drives are upgraded on first unlock. New recovery codes contain 20 characters, and issuing a new code invalidates the previous code. Windows notifications can appear when drives are locked due to inactivity, Windows screen lock, or Ctrl+Alt+L; notifications can be disabled in Settings. A reminder appears after 180 days without a password change.
+- Updates: GitHub Releases is used to check and retrieve updates. File-protection operations work offline.
 - Languages: Turkish, English, Russian, Arabic
 - Source code: The Windows application is proprietary/closed source
 
