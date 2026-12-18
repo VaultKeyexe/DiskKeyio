@@ -4,6 +4,7 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
+# Search engines & AI Search / User-requested fetch bots (Allowed)
 User-agent: OAI-SearchBot
 Allow: /
 User-agent: ChatGPT-User
@@ -14,14 +15,34 @@ User-agent: Claude-User
 Allow: /
 User-agent: Googlebot
 Allow: /
+# Microsoft Bing & Copilot search
 User-agent: Bingbot
 Allow: /
 User-agent: PerplexityBot
 Allow: /
+User-agent: Perplexity-User
+Allow: /
 User-agent: Applebot
 Allow: /
+# DuckDuckGo AI / Search
+User-agent: DuckAssistBot
+Allow: /
+# You.com AI Search
+User-agent: YouBot
+Allow: /
+# Meta AI user-requested fetch
+User-agent: Meta-ExternalFetcher
+Allow: /
+# Mistral AI user-requested fetch
+User-agent: MistralAI-User
+Allow: /
+# xAI / Grok search & fetch
+User-agent: GrokBot
+Allow: /
+User-agent: xAI-Bot
+Allow: /
 
-# Training crawlers are controlled separately from search crawlers.
+# Training crawlers are controlled separately from search crawlers (Disallowed).
 User-agent: GPTBot
 Disallow: /
 User-agent: ClaudeBot
@@ -30,6 +51,35 @@ User-agent: anthropic-ai
 Disallow: /
 # Gemini / Google AI training and grounding control
 User-agent: Google-Extended
+Disallow: /
+# Apple Intelligence training control
+User-agent: Applebot-Extended
+Disallow: /
+# Meta AI (Llama) training
+User-agent: Meta-ExternalAgent
+Disallow: /
+User-agent: FacebookBot
+Disallow: /
+# ByteDance (TikTok / Doubao)
+User-agent: Bytespider
+Disallow: /
+# Amazon AI
+User-agent: Amazonbot
+Disallow: /
+# Common Crawl (used by many open-source LLMs)
+User-agent: CCBot
+Disallow: /
+# Cohere AI
+User-agent: cohere-ai
+Disallow: /
+# Diffbot
+User-agent: Diffbot
+Disallow: /
+# DeepSeek
+User-agent: DeepSeekBot
+Disallow: /
+# xAI / Grok training
+User-agent: Grok
 Disallow: /
 
 Sitemap: https://vaultkeyexe.github.io/DiskKeyio/sitemap.xml
